@@ -8,6 +8,9 @@ File: huffman.py
 * _hc_encode_(text) - encodes the text and returns the codeword.
 * _demo_dickens_() - encodes the first 200 characters from a text file 'dickens', that must be in the same directory as the codefile. Prints the resulting code and the number of bytes it takes.
 
+### Run:
+Either import the prementioned functions or comment in one of the tests. Then run from command line (or terminal) with command `python huffman.py`
+
 ## Using ranged ANS coding
 File: rANS.py
 
@@ -23,3 +26,16 @@ Higher level:
 
 Example:
 * _demo_dickens_() - requires text file 'dickens' to exist at the same directory. Encodes the first 200 characters of the file and presents the resulting code, and the number of bytes it takes to store.
+
+### Run:
+Either import the prementioned functions or comment in one of the tests. Then run from command line (or terminal) with command `python rANS.py`
+
+## Comparing Huffman coding and rANS
+File: compare.py
+
+Function:
+* _run_tests_() - used for running tests. Additional possible parameters - block size for tests, file name for text source.
+
+### Run:
+Run from command line (or terminal) with command `python compare.py`
+Requires text file 'dickens' in running directory. Can modify and use other files.
