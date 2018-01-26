@@ -15,11 +15,11 @@ Modify the content of the main method or import the class, create an object and 
 File: src/RANSimpl.java
 
 ### Functions:
-Lower level:
+#### Lower level:
 * _encode_(_symbol_, _x_) - encodes the symbol to the given _x_ and returns the new _x_.
 * _decode_(_x_) - decodes a symbol and returns the new _x_.
 
-Higher level:
+#### Higher level:
 * _encode_text_with_dict_(_text_, possible x value) - calculates probabilities of symbols in given text and then encodes the text based on this. Returns the variable into which the text is encoded. Default starting _x_ is 0.
 * _encode_text_with_dict_check_(_text_) - encodes the text and checks if it can be decoded as well. Returns the coded value.
 * _decode_text_(_x_, _nr_of_symbols_) - takes the encoded _x_ and the number of symbols to read from this _x_.
