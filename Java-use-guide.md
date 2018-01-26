@@ -24,7 +24,7 @@ File: src/RANSimpl.java
 * _encode_text_with_dict_check_(_text_) - encodes the text and checks if it can be decoded as well. Returns the coded value.
 * _decode_text_(_x_, _nr_of_symbols_) - takes the encoded _x_ and the number of symbols to read from this _x_.
 
-Example:
+#### Example:
 * _demo_dickens_(_blockSize_) - expects 'dickens' text file to exist in the running directory. Encodes the text into given block size pieces.
 
 
