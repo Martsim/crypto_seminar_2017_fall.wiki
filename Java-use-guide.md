@@ -34,11 +34,11 @@ Either import the prementioned functions or run the main method for a test.
 ## Comparing Huffman coding and rANS
 File: src/CompareTwo.java
 
-Classes:
+### Classes:
 * ComparisonValues - used by the comparer for storing calculated values during the test.
 * CompareTwo - class which runs the tests.
 
-Function:
+### Function:
 * _runTests_(block_size, filename) - used for running tests. Reads chunks of block_size from given file and encodes them with Huffman coding and rANS. Calculates the average compression rates, how many times which algorithm was better.
 
 ### Run:
